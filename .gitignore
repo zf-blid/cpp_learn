@@ -23,3 +23,7 @@ Thumbs.db
 .vscode/
 .vscode/*
 .vscode/settings.json
+# 编译产物
+*.exe
+*.o
+
