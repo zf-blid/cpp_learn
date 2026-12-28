@@ -18,6 +18,6 @@ int main()
     //指针前加*代表解引用，找到指针指向的内存中的数据
     *p=1000;
     cout<<"a="<<a<<endl;
-    cout<<"*p="<<p<<endl;
-
+    cout<<"*p="<<*p<<endl;
+    return 0;
 }
